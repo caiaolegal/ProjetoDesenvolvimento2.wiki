@@ -9,6 +9,7 @@ Caio Gabriel contribuiu com as seguintes atividades:
 
 https://github.com/caiaolegal/ProjetoDesenvolvimento2/blob/master/Diagrama.png
 https://github.com/caiaolegal/ProjetoDesenvolvimento2/blob/master/Diagrama%202.png
+https://github.com/caiaolegal/ProjetoDesenvolvimento2/blob/master/Diagrama6.jpg
 
 Victor Caetano contribuiu com as seguintes atividades:
 
